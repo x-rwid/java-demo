@@ -1,4 +1,4 @@
-package demobeanfactory;
+package beanfactory;
 
 import java.util.Objects;
 

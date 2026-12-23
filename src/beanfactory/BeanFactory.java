@@ -1,4 +1,4 @@
-package demobeanfactory;
+package beanfactory;
 
 import java.lang.reflect.Constructor;
 import java.lang.reflect.Field;

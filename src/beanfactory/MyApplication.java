@@ -1,4 +1,4 @@
-package demobeanfactory;
+package beanfactory;
 
 @Singleton
 public class MyApplication {

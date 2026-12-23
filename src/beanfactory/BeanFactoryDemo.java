@@ -1,4 +1,4 @@
-package demobeanfactory;
+package beanfactory;
 
 public class BeanFactoryDemo {
     // Dependency Injection Framework
@@ -13,7 +13,7 @@ public class BeanFactoryDemo {
         DBService dbService2 = beanFactory.getInstanceOf(DBService.class);
         IO.println("DBService'ni instance'lari bir xilmi? " + (dbService1 == dbService2));
 
-        MyApplication app = beanFactory.getInstanceOf(MyApplication.class);
+        MyApplication app = BeanFactory.INSTANCE.getInstanceOf(MyApplication.class);
         IO.println("App DBService yordamida tuzilgan: " + app.isDBServiceSet());
     }
 }
